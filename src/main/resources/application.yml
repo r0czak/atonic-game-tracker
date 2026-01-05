@@ -1,0 +1,12 @@
+server:
+  port: 8081
+  address: localhost
+
+spring:
+  application:
+    name: game-tracker
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://127.0.0.1:9000
